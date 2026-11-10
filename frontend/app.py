@@ -12,11 +12,11 @@ st.divider()
 # Layout
 col1, col2, col3 = st.columns([1, 4, 1])   # ratios set relative widths
 with col1:
-    st.write("This goes in the middle column")
+    st.write("This goes in the left column")
 
 with col2:
     m = build_map(load_landmarks())
     st_folium(m, height=600, use_container_width=True, returned_objects=[])
 
 with col3:
-    st.write("This goes in the middle column")
+    st.write("This goes in the right column")
