@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="hi! i got a base version of it working and displaying as an html file" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="bfs-branch" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0009632446450776" />
+      <entry key="MS500" value="1.4574515697079682" />
+      <entry key="S2" value="4.681608368799862" />
+      <entry key="S5" value="9.267784644759782" />
+      <entry key="S10" value="12.603300141177403" />
+      <entry key="S30" value="15.892935172362359" />
+      <entry key="S60" value="17.015550998605658" />
+      <entry key="M2" value="19.39418454643135" />
+      <entry key="M5" value="30.580933969505434" />
+      <entry key="M10" value="44.929832002157276" />
+      <entry key="M15" value="56.8877541699402" />
+      <entry key="M30" value="90.45906463627011" />
+      <entry key="H1" value="139.03495843103946" />
+      <entry key="H2" value="188.93062114221127" />
+      <entry key="H4" value="229.45543741654092" />
+      <entry key="D1" value="279.31470731092" />
+      <entry key="W1" value="290.11833587837333" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.888588537136411E-134" />
+      <entry key="S5" value="3.8394964767056626E-54" />
+      <entry key="S10" value="1.9594633134370382E-27" />
+      <entry key="S30" value="1.2513507134660285E-9" />
+      <entry key="S60" value="3.5374435885970984E-5" />
+      <entry key="M2" value="0.005947792967061109" />
+      <entry key="M5" value="0.13203754983295551" />
+      <entry key="M10" value="0.4696612759358055" />
+      <entry key="M15" value="0.9011430500165867" />
+      <entry key="M30" value="2.3148198439293766" />
+      <entry key="H1" value="4.344332813843026" />
+      <entry key="H2" value="6.321841534501652" />
+      <entry key="H4" value="7.833323013354548" />
+      <entry key="D1" value="9.575656219190039" />
+      <entry key="W1" value="9.937505736156393" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9871698289278906" />
+      <entry key="MS500" value="1.4523731996429898" />
+      <entry key="S2" value="4.6761242673154575" />
+      <entry key="S5" value="9.262812104643581" />
+      <entry key="S10" value="12.599713186586605" />
+      <entry key="S30" value="15.891337026818466" />
+      <entry key="S60" value="17.013250273536457" />
+      <entry key="M2" value="19.391107925710497" />
+      <entry key="M5" value="30.696714321994154" />
+      <entry key="M10" value="45.382791597707794" />
+      <entry key="M15" value="57.77110493443224" />
+      <entry key="M30" value="92.7521281657814" />
+      <entry key="H1" value="143.35738195733663" />
+      <entry key="H2" value="195.235547228991" />
+      <entry key="H4" value="237.27788785917778" />
+      <entry key="D1" value="288.88806718193416" />
+      <entry key="W1" value="300.05549884325967" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LpZEHg25UW2ESomVx0WG9dUE6A" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "JavaScript Debug.map.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Bfs.executor": "Run",
+    "Python.map_view.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "last_opened_file_path": "/Users/pialaddo/Documents/3346 stuff/final project/campus-pathfinder",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ebb3072d7bdf-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.11879.98" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="" />
+      <created>1794152856849</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794152856849</updated>
+    </task>
+    <task id="LOCAL-00001" summary="hi! i got a base version of it working and displaying as an html file">
+      <option name="closed" value="true" />
+      <created>1794342231694</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794342231694</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="hi! i got a base version of it working and displaying as an html file" />
+    <option name="LAST_COMMIT_MESSAGE" value="hi! i got a base version of it working and displaying as an html file" />
+  </component>
+</project>
