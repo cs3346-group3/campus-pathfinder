@@ -12,15 +12,22 @@ def load_landmarks():
     return data
 
 
-def build_map(landmarks):
+def build_map(landmarks, route=None):
     m = folium.Map([43.00897756988349, -81.27271612188628], zoom_start=16)
-    for name, coords in landmarks.items():
+    for name, data in landmarks.items():
         folium.Marker(
-            location=[coords["lat"], coords["lon"]],
+            location=[data["lat"], data["lon"]],
             tooltip=name,
-            popup=name,
-            icon=folium.Icon(icon="cloud"),
+            popup=folium.Popup(name, max_width=250),
+            icon=folium.Icon(
+                color=data.get("color", "cadetblue"),
+                icon=data.get("icon", "location-dot"),
+                prefix="fa",
+                icon_color="white",
+            ),
         ).add_to(m)
+    if route:
+       folium.PolyLine(route, color="blue", weight=5).add_to(m)
     return m
 
 
