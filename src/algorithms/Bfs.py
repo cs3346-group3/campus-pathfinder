@@ -15,7 +15,7 @@ WALKABLE = {
 }
 
 def getGraph():
-    G = nx.read_graphml("../data/western_walk.graphml")
+    G = nx.read_graphml("../../data/western_walk.graphml")
     return G
 
 def is_walkable(data):
@@ -92,10 +92,10 @@ def drawPaths(G,path):
             popup=str(n)
         ).add_to(map)
 
-    map.save("bfspath.html")
+    map.save("../../frontend/bfspath.html")
 
 def gettingLocations():
-    with open("../data/landmarks.json", "r") as file:
+    with open("../../data/landmarks.json", "r") as file:
         data = json.load(file)
     return data
 
@@ -142,7 +142,6 @@ bfsPath, bfsTree = Bfs(G, startingNode, endNode)
 
 drawPaths(G,bfsPath)
 
-drawAllNodes(G)
 highway_types = set()
 
 
