@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="hi! i got a base version of it working and displaying as an html file">
-      <change beforePath="$PROJECT_DIR$/scripts/all_nodes.html" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/all_nodes.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/bfspath.html" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/bfspath.html" afterDir="false" />
-    </list>
+    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="just merged main into here, will create pull request" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -30,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0009632446450776" />
-      <entry key="MS500" value="1.4574515697079682" />
-      <entry key="S2" value="4.681608368799862" />
-      <entry key="S5" value="9.267784644759782" />
-      <entry key="S10" value="12.603300141177403" />
-      <entry key="S30" value="15.892935172362359" />
-      <entry key="S60" value="17.015550998605658" />
-      <entry key="M2" value="19.39418454643135" />
-      <entry key="M5" value="30.580933969505434" />
-      <entry key="M10" value="44.929832002157276" />
-      <entry key="M15" value="56.8877541699402" />
-      <entry key="M30" value="90.45906463627011" />
-      <entry key="H1" value="139.03495843103946" />
-      <entry key="H2" value="188.93062114221127" />
-      <entry key="H4" value="229.45543741654092" />
-      <entry key="D1" value="279.31470731092" />
-      <entry key="W1" value="290.11833587837333" />
+      <entry key="MS100" value="1.6925547340554623" />
+      <entry key="MS500" value="1.9291606742509133" />
+      <entry key="S2" value="1.9817992719514694" />
+      <entry key="S5" value="1.993167624959282" />
+      <entry key="S10" value="2.0339262862153404" />
+      <entry key="S30" value="2.975944937825058" />
+      <entry key="S60" value="6.087981468533303" />
+      <entry key="M2" value="13.211141635366591" />
+      <entry key="M5" value="29.970514686821307" />
+      <entry key="M10" value="48.42850573057559" />
+      <entry key="M15" value="62.424262039597615" />
+      <entry key="M30" value="98.4284103160355" />
+      <entry key="H1" value="149.16414400114542" />
+      <entry key="H2" value="201.28512641125857" />
+      <entry key="H4" value="243.64109900809464" />
+      <entry key="D1" value="295.74485112740047" />
+      <entry key="W1" value="307.033807716869" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.888588537136411E-134" />
-      <entry key="S5" value="3.8394964767056626E-54" />
-      <entry key="S10" value="1.9594633134370382E-27" />
-      <entry key="S30" value="1.2513507134660285E-9" />
-      <entry key="S60" value="3.5374435885970984E-5" />
-      <entry key="M2" value="0.005947792967061109" />
-      <entry key="M5" value="0.13203754983295551" />
-      <entry key="M10" value="0.4696612759358055" />
-      <entry key="M15" value="0.9011430500165867" />
-      <entry key="M30" value="2.3148198439293766" />
-      <entry key="H1" value="4.344332813843026" />
-      <entry key="H2" value="6.321841534501652" />
-      <entry key="H4" value="7.833323013354548" />
-      <entry key="D1" value="9.575656219190039" />
-      <entry key="W1" value="9.937505736156393" />
+      <entry key="S2" value="2.272380181525472E-171" />
+      <entry key="S5" value="5.528310115359416E-69" />
+      <entry key="S10" value="7.435260664804836E-35" />
+      <entry key="S30" value="4.204994184727558E-12" />
+      <entry key="S60" value="2.0506082481459626E-6" />
+      <entry key="M2" value="0.0014320310396582461" />
+      <entry key="M5" value="0.07470266442519159" />
+      <entry key="M10" value="0.3532678143027024" />
+      <entry key="M15" value="0.7453151503137146" />
+      <entry key="M30" value="2.105185173189982" />
+      <entry key="H1" value="4.14294951914976" />
+      <entry key="H2" value="6.1735771802482695" />
+      <entry key="H4" value="7.740921683469465" />
+      <entry key="D1" value="9.556737390755119" />
+      <entry key="W1" value="9.934698537978807" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9871698289278906" />
-      <entry key="MS500" value="1.4523731996429898" />
-      <entry key="S2" value="4.6761242673154575" />
-      <entry key="S5" value="9.262812104643581" />
-      <entry key="S10" value="12.599713186586605" />
-      <entry key="S30" value="15.891337026818466" />
-      <entry key="S60" value="17.013250273536457" />
-      <entry key="M2" value="19.391107925710497" />
-      <entry key="M5" value="30.696714321994154" />
-      <entry key="M10" value="45.382791597707794" />
-      <entry key="M15" value="57.77110493443224" />
-      <entry key="M30" value="92.7521281657814" />
-      <entry key="H1" value="143.35738195733663" />
-      <entry key="H2" value="195.235547228991" />
-      <entry key="H4" value="237.27788785917778" />
-      <entry key="D1" value="288.88806718193416" />
-      <entry key="W1" value="300.05549884325967" />
+      <entry key="MS100" value="1.4631918586650876" />
+      <entry key="MS500" value="1.8717335998901998" />
+      <entry key="S2" value="1.966780520049477" />
+      <entry key="S5" value="1.9871026129638507" />
+      <entry key="S10" value="2.0307845558581286" />
+      <entry key="S30" value="2.974241482649248" />
+      <entry key="S60" value="6.086547159471095" />
+      <entry key="M2" value="13.209505580505834" />
+      <entry key="M5" value="30.03556494043331" />
+      <entry key="M10" value="48.76896260412273" />
+      <entry key="M15" value="63.154690889923664" />
+      <entry key="M30" value="100.51372142232131" />
+      <entry key="H1" value="153.28615512357698" />
+      <entry key="H2" value="207.44216231741242" />
+      <entry key="H4" value="251.37126505822076" />
+      <entry key="D1" value="305.2992948148639" />
+      <entry key="W1" value="316.9681633099574" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -110,10 +107,17 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "bfs-branch",
     "last_opened_file_path": "/Users/pialaddo/Documents/3346 stuff/final project/campus-pathfinder",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/algorithms" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -137,7 +141,23 @@
       <option name="project" value="LOCAL" />
       <updated>1794342231694</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="just merged main into here, will create pull request">
+      <option name="closed" value="true" />
+      <created>1794516057540</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794516057540</updated>
+    </task>
+    <task id="LOCAL-00003" summary="just merged main into here, will create pull request">
+      <option name="closed" value="true" />
+      <created>1794516259831</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794516259831</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -145,6 +165,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="hi! i got a base version of it working and displaying as an html file" />
-    <option name="LAST_COMMIT_MESSAGE" value="hi! i got a base version of it working and displaying as an html file" />
+    <MESSAGE value="just merged main into here, will create pull request" />
+    <option name="LAST_COMMIT_MESSAGE" value="just merged main into here, will create pull request" />
   </component>
 </project>
