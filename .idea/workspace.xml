@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="hi! i got a base version of it working and displaying as an html file" />
+    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="hi! i got a base version of it working and displaying as an html file">
+      <change beforePath="$PROJECT_DIR$/scripts/all_nodes.html" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/all_nodes.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/bfspath.html" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/bfspath.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -105,6 +108,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "bfs-branch",
     "last_opened_file_path": "/Users/pialaddo/Documents/3346 stuff/final project/campus-pathfinder",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
