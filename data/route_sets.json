@@ -1,0 +1,104 @@
+{
+  "seed": 42,
+  "test_fraction": 0.3333333333333333,
+  "method": "unordered landmark pairs, classed by straight-line distance, shuffled per class with random.Random(seed), first round(n*test_fraction) go to test",
+  "thresholds_m": {
+    "short": "< 350",
+    "medium": "350-600",
+    "long": ">= 600"
+  },
+  "tuning": [
+    {
+      "start": "Alumni Hall",
+      "end": "Western Rec Centre",
+      "straight_line_m": 285.1,
+      "length_class": "short"
+    },
+    {
+      "start": "Natural Science Building",
+      "end": "North Campus Building",
+      "straight_line_m": 263.1,
+      "length_class": "short"
+    },
+    {
+      "start": "Alumni Hall",
+      "end": "Huron College",
+      "straight_line_m": 345.7,
+      "length_class": "short"
+    },
+    {
+      "start": "Natural Science Building",
+      "end": "UCC",
+      "straight_line_m": 301.6,
+      "length_class": "short"
+    },
+    {
+      "start": "Alumni Hall",
+      "end": "Natural Science Building",
+      "straight_line_m": 500.7,
+      "length_class": "medium"
+    },
+    {
+      "start": "UCC",
+      "end": "Western Rec Centre",
+      "straight_line_m": 558.1,
+      "length_class": "medium"
+    },
+    {
+      "start": "Huron College",
+      "end": "Natural Science Building",
+      "straight_line_m": 446.8,
+      "length_class": "medium"
+    },
+    {
+      "start": "Huron College",
+      "end": "North Campus Building",
+      "straight_line_m": 684.0,
+      "length_class": "long"
+    },
+    {
+      "start": "Natural Science Building",
+      "end": "Western Rec Centre",
+      "straight_line_m": 774.2,
+      "length_class": "long"
+    },
+    {
+      "start": "Alumni Hall",
+      "end": "North Campus Building",
+      "straight_line_m": 624.8,
+      "length_class": "long"
+    }
+  ],
+  "test": [
+    {
+      "start": "Huron College",
+      "end": "UCC",
+      "straight_line_m": 170.4,
+      "length_class": "short"
+    },
+    {
+      "start": "Alumni Hall",
+      "end": "UCC",
+      "straight_line_m": 275.5,
+      "length_class": "short"
+    },
+    {
+      "start": "North Campus Building",
+      "end": "UCC",
+      "straight_line_m": 519.7,
+      "length_class": "medium"
+    },
+    {
+      "start": "Huron College",
+      "end": "Western Rec Centre",
+      "straight_line_m": 593.1,
+      "length_class": "medium"
+    },
+    {
+      "start": "North Campus Building",
+      "end": "Western Rec Centre",
+      "straight_line_m": 852.0,
+      "length_class": "long"
+    }
+  ]
+}
