@@ -1,15 +1,4 @@
-"""Build tuning / held-out test route sets from data/landmarks.json.
 
-Usage (from the repo root):  python scripts/make_route_sets.py
-Writes data/route_sets.json. Running it again with the same seed and
-landmarks gives the exact same split.
-
-- Pairs: every unordered pair of landmarks (A, B).
-- Length class uses STRAIGHT-LINE distance (not any search result), so no
-  algorithm output is used to build the sets.
-- Split is done per length class so both sets get short/medium/long routes.
-- Do NOT tune anything on the "test" set.
-"""
 import itertools
 import json
 import random

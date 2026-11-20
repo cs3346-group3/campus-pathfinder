@@ -1,7 +1,4 @@
-"""Download the Western campus walking graph and save it to data/western_walk.graphml.
 
-Usage (from the repo root):  python scripts/download_map.py
-"""
 from pathlib import Path
 
 import osmnx as ox

@@ -1,16 +1,3 @@
-"""Uniform Cost Search on the campus walking graph.
-
-Cost = edge "length" in meters. For parallel edges (MultiDiGraph) we use the shortest one.
-
-Return format (same call style as astar(G, start, goal)):
-    path            list of node IDs from start to goal ([] if not found)
-    distance        total length in meters (None if not found)
-    nodes_expanded  number of nodes popped and expanded
-    runtime         seconds (time.perf_counter)
-    found           True if a path was found
-    runtime_ms      runtime in milliseconds (the frontend reads this)
-    max_frontier    largest size the priority queue reached
-"""
 import heapq
 import time
 
@@ -87,7 +74,6 @@ def ucs(G, start, goal):
 
 
 if __name__ == "__main__":
-    # Demo: python -m src.algorithms.ucs  (run from the repo root)
     import json
     from pathlib import Path
 
