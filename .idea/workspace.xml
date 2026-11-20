@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="just merged main into here, will create pull request">
-      <change beforePath="$PROJECT_DIR$/.idea/campus-pathfinder.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/campus-pathfinder.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/bfspath.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/bfspath.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/algorithms/Bfs.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/algorithms/bfs.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/algorithms/astar.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/algorithms/astar.py" afterDir="false" />
+    <list default="true" id="8ceb46c0-1b52-4a1b-b5b7-7eadcdc28d42" name="Changes" comment="made some fixes">
+      <change beforePath="$PROJECT_DIR$/frontend/bfspath.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/all_nodes.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/bfspath.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -189,7 +186,23 @@
       <option name="project" value="LOCAL" />
       <updated>1795210627239</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="made some fixes">
+      <option name="closed" value="true" />
+      <created>1795212047279</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795212047281</updated>
+    </task>
+    <task id="LOCAL-00008" summary="made some fixes">
+      <option name="closed" value="true" />
+      <created>1795212115659</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795212115659</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -198,6 +211,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="hi! i got a base version of it working and displaying as an html file" />
     <MESSAGE value="just merged main into here, will create pull request" />
-    <option name="LAST_COMMIT_MESSAGE" value="just merged main into here, will create pull request" />
+    <MESSAGE value="made some fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="made some fixes" />
   </component>
 </project>
