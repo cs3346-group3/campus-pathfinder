@@ -7,6 +7,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 from src.graph import load_graph, snap_landmarks
 from src.algorithms.astar import astar
+from src.algorithms.ucs import ucs
 from map_view import load_landmarks, build_map
 
 st.set_page_config(page_title="Campus Pathfinder", layout="wide")
@@ -27,7 +28,7 @@ snapped = get_snapped(G, landmarks)
 ALGORITHMS = {
     # "BFS (Breadth First Search)": bfs,
     # "DFS (Depth First Search)": dfs,
-    # "UCS": ucs,
+    "UCS": ucs,
     "A*": astar,
 }
 
