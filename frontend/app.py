@@ -27,9 +27,9 @@ landmarks = load_landmarks()
 snapped = get_snapped(G, landmarks)
 
 ALGORITHMS = {
-    # "BFS (Breadth First Search)": bfs,
+    "BFS (Breadth First Search)": bfs,
     # "DFS (Depth First Search)": dfs,
-    # "UCS": ucs,
+    "UCS": ucs,
     "A*": astar,
 }
 
