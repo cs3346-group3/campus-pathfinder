@@ -3,6 +3,14 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Mac
+.DS_Store
+
+# PyCharm
+.idea/workspace.xml
+.idea/shelf/
+.idea/pySourceRootDetection.xml
+
 # C extensions
 *.so
 
