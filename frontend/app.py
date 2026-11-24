@@ -7,7 +7,6 @@ import streamlit as st
 from streamlit_folium import st_folium
 from src.graph import load_graph, snap_landmarks
 from src.algorithms.astar import astar
-from src.algorithms.bfs import bfs
 from src.algorithms.ucs import ucs
 from map_view import load_landmarks, build_map
 
@@ -27,7 +26,7 @@ landmarks = load_landmarks()
 snapped = get_snapped(G, landmarks)
 
 ALGORITHMS = {
-    "BFS (Breadth First Search)": bfs,
+    # "BFS (Breadth First Search)": bfs,
     # "DFS (Depth First Search)": dfs,
     "UCS": ucs,
     "A*": astar,

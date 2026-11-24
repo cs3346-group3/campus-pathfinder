@@ -2,7 +2,7 @@ import time
 
 import osmnx as ox
 
-G = ox.load_graphml("data/western_walk.graphml")
+G = ox.load_graphml("../data/western_walk.graphml")
 
 def heuristic(G, node, goal):
     return ox.distance.great_circle(
