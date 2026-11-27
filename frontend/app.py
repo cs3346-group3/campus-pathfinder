@@ -9,6 +9,7 @@ from src.graph import load_graph, snap_landmarks
 from src.algorithms.astar import astar
 from src.algorithms.bfs import bfs
 from src.algorithms.ucs import ucs
+from src.algorithms.dfs import dfs
 from map_view import load_landmarks, build_map
 
 st.set_page_config(page_title="Campus Pathfinder", layout="wide")
@@ -28,7 +29,7 @@ snapped = get_snapped(G, landmarks)
 
 ALGORITHMS = {
     "BFS (Breadth First Search)": bfs,
-    # "DFS (Depth First Search)": dfs,
+    "DFS (Depth First Search)": dfs,
     "UCS": ucs,
     "A*": astar,
 }
@@ -54,7 +55,7 @@ with col1:
 
     option = st.selectbox(
         "PATHFINDING ALGORITHM:",
-        ("BFS (Breadth First Search)", "DFS (Depth First Search)", "UCS", "A*"),
+        tuple(ALGORITHMS),
         index=None,
         placeholder="Select Algorithm ..."
     )
