@@ -229,3 +229,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/osmnx_cache/
+
+.idea/
+.DS_Store
