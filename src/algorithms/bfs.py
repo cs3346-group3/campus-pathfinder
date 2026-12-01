@@ -12,7 +12,17 @@ WALKABLE = {
     "footway",
     "path",
     "pedestrian",
-    "steps"
+    "steps",
+    # The graph is already an OSMnx walk network, so these are walkable too.
+    # Leaving them out made BFS/DFS disagree with UCS/A* (e.g. Western Rec Centre).
+    "service",
+    "residential",
+    "unclassified",
+    "tertiary",
+    "secondary",
+    "secondary_link",
+    "track",
+    "bus_stop",
 }
 
 # def getGraph():
