@@ -1,9 +1,7 @@
 import json
-from html import escape
 from pathlib import Path
 
 import folium
-from folium.map import CustomPane
 
 LANDMARKS_PATH = Path(__file__).resolve().parent.parent / "data" / "landmarks.json"
 
@@ -29,19 +27,9 @@ def build_map(landmarks, routes=None):
                 icon_color="white",
             ),
         ).add_to(m)
-    has_routes = False
     for i, r in enumerate(routes or []):
         if not r["coords"]:
             continue
-        pane = f"route-{i}"
-        CustomPane(pane, z_index=400 + i, pointer_events=True).add_to(m)
-        color = escape(r["color"], quote=True)
-        label = (
-            '<span aria-hidden="true" style="display:inline-block;width:18px;'
-            f'height:4px;background:{color};margin-right:5px;vertical-align:middle"></span>'
-            f'{escape(r["name"])}'
-        )
-        layer = folium.FeatureGroup(name=label, overlay=True, show=True).add_to(m)
         # vary weight so overlapping paths stay visible (earlier = thicker, underneath)
         folium.PolyLine(
             r["coords"],
@@ -49,12 +37,21 @@ def build_map(landmarks, routes=None):
             weight=max(9 - 2 * i, 3),
             opacity=0.85,
             tooltip=r["name"],
-            pane=pane,
-        ).add_to(layer)
-        has_routes = True
+        ).add_to(m)
 
-    if has_routes:
-        folium.LayerControl(collapsed=False).add_to(m)
+    if routes:
+        items = "".join(
+            f"<div style='margin:2px 0'><span style='display:inline-block;width:22px;"
+            f"height:4px;background:{r['color']};margin-right:6px;vertical-align:middle'></span>"
+            f"{r['name']}</div>"
+            for r in routes
+        )
+        legend = (
+            "<div style='position:fixed;bottom:25px;left:25px;z-index:9999;background:white;"
+            "padding:8px 12px;border:1px solid #888;border-radius:6px;font-size:13px;"
+            f"color:#222'><b>Algorithms</b>{items}</div>"
+        )
+        m.get_root().html.add_child(folium.Element(legend))
     return m
 
 
