@@ -12,7 +12,8 @@ def load_landmarks():
     return data
 
 
-def build_map(landmarks, route=None):
+def build_map(landmarks, routes=None):
+    """routes: list of dicts with keys name, coords ([[lat, lon], ...]), color."""
     m = folium.Map([43.00897756988349, -81.27271612188628], zoom_start=16)
     for name, data in landmarks.items():
         folium.Marker(
@@ -26,8 +27,31 @@ def build_map(landmarks, route=None):
                 icon_color="white",
             ),
         ).add_to(m)
-    if route:
-       folium.PolyLine(route, color="blue", weight=5).add_to(m)
+    for i, r in enumerate(routes or []):
+        if not r["coords"]:
+            continue
+        # vary weight so overlapping paths stay visible (earlier = thicker, underneath)
+        folium.PolyLine(
+            r["coords"],
+            color=r["color"],
+            weight=max(9 - 2 * i, 3),
+            opacity=0.85,
+            tooltip=r["name"],
+        ).add_to(m)
+
+    if routes:
+        items = "".join(
+            f"<div style='margin:2px 0'><span style='display:inline-block;width:22px;"
+            f"height:4px;background:{r['color']};margin-right:6px;vertical-align:middle'></span>"
+            f"{r['name']}</div>"
+            for r in routes
+        )
+        legend = (
+            "<div style='position:fixed;bottom:25px;left:25px;z-index:9999;background:white;"
+            "padding:8px 12px;border:1px solid #888;border-radius:6px;font-size:13px;"
+            f"color:#222'><b>Algorithms</b>{items}</div>"
+        )
+        m.get_root().html.add_child(folium.Element(legend))
     return m
 
 

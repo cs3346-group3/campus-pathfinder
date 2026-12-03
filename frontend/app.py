@@ -34,6 +34,13 @@ ALGORITHMS = {
     "A*": astar,
 }
 
+COLORS = {
+    "BFS (Breadth First Search)": "#e41a1c",
+    "DFS (Depth First Search)": "#4daf4a",
+    "UCS": "#ff7f00",
+    "A*": "#377eb8",
+}
+
 # hide default streamlit header
 st.markdown(
     "<style>"
@@ -48,17 +55,10 @@ st.divider()
 
 
 # Layout
-col1, col2, col3 = st.columns([1, 4, 1])   # ratios set relative widths
+col1, col2 = st.columns([1, 4])   # ratios set relative widths
 with col1:
     landmarks = load_landmarks()
     landmark_names = sorted(snapped)
-
-    option = st.selectbox(
-        "PATHFINDING ALGORITHM:",
-        tuple(ALGORITHMS),
-        index=None,
-        placeholder="Select Algorithm ..."
-    )
 
     origin = st.selectbox(
         "ORIGIN:",
@@ -81,30 +81,51 @@ with col1:
 
     find_path = st.button(
         "Find Path",
-        disabled=not (option and origin and destination and origin != destination),
+        disabled=not (origin and destination and origin != destination),
     )
 
 
 if find_path:
     start = snapped[origin]["node"]
     goal = snapped[destination]["node"]
-    #call the selected search algorithm
-    result = ALGORITHMS[option](G, start, goal)
-    st.session_state["result"] = result
-    st.session_state["route"] = [[G.nodes[n]["y"], G.nodes[n]["x"]] for n in result["path"]]
+    # run every algorithm on the same origin/destination
+    results = {}
+    for name, fn in ALGORITHMS.items():
+        result = fn(G, start, goal)
+        result["coords"] = [[G.nodes[n]["y"], G.nodes[n]["x"]] for n in result["path"]]
+        results[name] = result
+    st.session_state["results"] = results
+
+results = st.session_state.get("results")
 
 with col2:
-    m = build_map(landmarks, st.session_state.get("route"))
+    routes = (
+        [
+            {"name": name, "coords": r["coords"], "color": COLORS[name]}
+            for name, r in results.items()
+            if r["distance"] is not None
+        ]
+        if results
+        else None
+    )
+    m = build_map(landmarks, routes)
     st_folium(m, height=500, use_container_width=True, returned_objects=[])
 
-with col3:
-    r = st.session_state.get("result")
-    if r and r["distance"] is not None:
-        st.metric("Distance", f"{r['distance']:.0f} m")
-        st.metric("Walk time", f"{r['distance'] / 84:.1f} min")
-        st.metric("Nodes expanded", r["nodes_expanded"])
-        st.metric("Runtime", f"{r['runtime_ms']:.2f} ms")
-    elif r:
-        st.warning("No path found.")
+# metrics side by side, one column per algorithm
+if results:
+    metric_cols = st.columns(len(results))
+    for mc, (name, r) in zip(metric_cols, results.items()):
+        with mc:
+            st.markdown(
+                f"<h4 style='border-bottom:4px solid {COLORS[name]};padding-bottom:4px'>{name}</h4>",
+                unsafe_allow_html=True,
+            )
+            if r["distance"] is not None:
+                st.metric("Distance", f"{r['distance']:.0f} m")
+                st.metric("Walk time", f"{r['distance'] / 84:.1f} min")
+                st.metric("Nodes expanded", r["nodes_expanded"])
+                st.metric("Runtime", f"{r['runtime_ms']:.2f} ms")
+            else:
+                st.warning("No path found.")
 
 
