@@ -16,6 +16,8 @@ def dfs(G, start, goal):
     # Initialize your search statistics
     nodes_expanded = 0
     max_frontier = len(stack)
+    # Nodes in the order they are expanded (for the Sweep screen)
+    explored = []
 
     # Adding the loop
     while stack:
@@ -25,6 +27,7 @@ def dfs(G, start, goal):
         current = stack.pop()
         # Increment nodes_expanded
         nodes_expanded += 1
+        explored.append(current)
         # Check whether current equals goal
         # If so, break out of the loop
         if current == goal:
@@ -64,6 +67,7 @@ def dfs(G, start, goal):
             "distance": None,
             "nodes_expanded": nodes_expanded,
             "max_frontier": max_frontier,
+            "explored": explored,
             "runtime_ms": (time.perf_counter() - t0) * 1000
         }
 
@@ -83,5 +87,6 @@ def dfs(G, start, goal):
         "distance": g[goal],
         "nodes_expanded": nodes_expanded,
         "max_frontier": max_frontier,
+        "explored": explored,
         "runtime_ms": (time.perf_counter() - t0) * 1000
     }

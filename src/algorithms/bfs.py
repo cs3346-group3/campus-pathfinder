@@ -50,12 +50,14 @@ def bfs(G, start, goal):
 
     nodes_expanded = 0
     max_frontier = 0
+    explored = []  # nodes in the order they are expanded (for the Sweep screen)
 
     while queue:
         max_frontier = max(max_frontier, len(queue))
 
         node = queue.popleft()
         nodes_expanded += 1
+        explored.append(node)
 
         if node == goal:
             break
@@ -87,6 +89,7 @@ def bfs(G, start, goal):
             "distance": None,
             "nodes_expanded": nodes_expanded,
             "max_frontier": max_frontier,
+            "explored": explored,
             "runtime_ms": (time.perf_counter() - t0) * 1000
         }
 
@@ -105,6 +108,7 @@ def bfs(G, start, goal):
         "distance": g[goal],
         "nodes_expanded": nodes_expanded,
         "max_frontier": max_frontier,
+        "explored": explored,
         "runtime_ms": (time.perf_counter() - t0) * 1000
     }
 
@@ -178,9 +182,3 @@ def bfs(G, start, goal):
 # #drawPaths(G, bfsResult["path"])
 #
 # print(bfsResult)
-
-
-
-
-
-

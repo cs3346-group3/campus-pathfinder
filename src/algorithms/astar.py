@@ -2,8 +2,6 @@ import time
 
 import osmnx as ox
 
-G = ox.load_graphml("data/western_walk.graphml")
-
 def heuristic(G, node, goal):
     return ox.distance.great_circle(
         G.nodes[node]["y"], G.nodes[node]["x"],
@@ -14,8 +12,9 @@ def astar(G, start, goal):
     t0 = time.perf_counter()
     nodes_expanded = 0
     max_frontier = 0
+    explored = []  # nodes in the order they are expanded (for the Sweep screen)
     frontier = {start: heuristic(G, start, goal)}   # active frontier
-    g = {start: 0} # g values for each node  
+    g = {start: 0} # g values for each node
     parent = {} #predecessor of each node
 
     while frontier:
@@ -23,6 +22,7 @@ def astar(G, start, goal):
         node = min(frontier, key=frontier.get)   # find lowest f val in the active frontier
         del frontier[node] # pop from AF
         nodes_expanded += 1
+        explored.append(node)
 
         if node == goal:
         # build the path list from goal - start, then reverse
@@ -31,7 +31,8 @@ def astar(G, start, goal):
                 path.append(parent[path[-1]])
             path.reverse()
             return {"path": path, "distance": g[goal], "nodes_expanded": nodes_expanded,
-                    "max_frontier": max_frontier, "runtime_ms": (time.perf_counter() - t0) * 1000}
+                    "max_frontier": max_frontier, "explored": explored,
+                    "runtime_ms": (time.perf_counter() - t0) * 1000}
 
         for nbr in G.neighbors(node):
             edge_len = min(d["length"] for d in G[node][nbr].values())
@@ -42,4 +43,5 @@ def astar(G, start, goal):
                 parent[nbr] = node
 
     return {"path": [], "distance": None, "nodes_expanded": nodes_expanded,
-            "max_frontier": max_frontier, "runtime_ms": (time.perf_counter() - t0) * 1000}
+            "max_frontier": max_frontier, "explored": explored,
+            "runtime_ms": (time.perf_counter() - t0) * 1000}
