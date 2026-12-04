@@ -10,7 +10,7 @@ def edge_cost(G, u, v):
     return data["length"]
 
 
-def make_result(path, distance, nodes_expanded, max_frontier, t0):
+def make_result(path, distance, nodes_expanded, max_frontier, t0, explored=None):
     runtime = time.perf_counter() - t0
     return {
         "path": path,
@@ -20,6 +20,7 @@ def make_result(path, distance, nodes_expanded, max_frontier, t0):
         "found": distance is not None,
         "runtime_ms": runtime * 1000,
         "max_frontier": max_frontier,
+        "explored": explored or [],
     }
 
 
@@ -41,6 +42,7 @@ def ucs(G, start, goal):
     expanded = set()
     nodes_expanded = 0
     max_frontier = 1
+    explored_order = []  # nodes in the order they are expanded (for the Sweep screen)
 
     while frontier:
         cost, _, node = heapq.heappop(frontier)
@@ -49,13 +51,14 @@ def ucs(G, start, goal):
             continue
         expanded.add(node)
         nodes_expanded += 1
+        explored_order.append(node)
 
         if node == goal:
             path = [goal]
             while path[-1] != start:
                 path.append(parent[path[-1]])
             path.reverse()
-            return make_result(path, cost, nodes_expanded, max_frontier, t0)
+            return make_result(path, cost, nodes_expanded, max_frontier, t0, explored_order)
 
         for nbr in G.neighbors(node):
             if nbr in expanded:
@@ -70,7 +73,7 @@ def ucs(G, start, goal):
         max_frontier = max(max_frontier, len(frontier))
 
     # edge case: no path
-    return make_result([], None, nodes_expanded, max_frontier, t0)
+    return make_result([], None, nodes_expanded, max_frontier, t0, explored_order)
 
 
 if __name__ == "__main__":
